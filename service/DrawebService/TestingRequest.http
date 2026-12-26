@@ -1,0 +1,46 @@
+POST http://localhost:5043/draweb-api/users
+Content-Type: application/json
+
+{
+    "username": "newuser22",
+    "password": "password133",
+    "email": "newuser22@example.com"
+}
+
+###
+
+POST http://localhost:5043/draweb-api/authenticate
+Content-Type: application/json
+
+{
+    "username": "pale",
+    "password": "1"
+}
+
+###
+
+POST http://localhost:5043/draweb-api/users/9/drawings
+Content-Type: application/json
+Authorization: Bearer eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJhdWQiOiJodHRwOi8vbG9jYWxob3N0OjUwNDMiLCJpc3MiOiJodHRwOi8vbG9jYWxob3N0OjUwNDMiLCJleHAiOjE3NjM1OTk2MDcsInNpZCI6IjkiLCJuaWNrbmFtZSI6InBhbGUiLCJlbWFpbCI6ImVAZ21haWwuY29tIiwiaHR0cDovL3NjaGVtYXMubWljcm9zb2Z0LmNvbS93cy8yMDA4LzA2L2lkZW50aXR5L2NsYWltcy9yb2xlIjoiTWVtYmVyIiwiaWF0IjoxNzYzNTk5NjA3LCJuYmYiOjE3NjM1OTk2MDd9.v6X5rH61jToVeiToyKzY_BxHGUtGH0uIRtlzCdpOdnQ
+
+{
+    "title": "My First Drawing",
+    "svg": "<line x1=\"353.6714286804199\" y1=\"180.3428497314453\" x2=\"447.6714286804199\" y2=\"320.3428497314453\" style=\"stroke:black;stroke-width:3;fill:transparent\"></line><line x1=\"503.6714286804199\" y1=\"186.3428497314453\" x2=\"213.67142868041992\" y2=\"373.3428497314453\" style=\"stroke:black;stroke-width:3;fill:transparent\"></line>"
+}
+
+###
+
+GET http://localhost:5043/draweb-api/users/9/drawings?size=2
+Content-Type: application/json
+Authorization: Bearer eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJhdWQiOiJodHRwOi8vbG9jYWxob3N0OjUwNDMiLCJpc3MiOiJodHRwOi8vbG9jYWxob3N0OjUwNDMiLCJleHAiOjE3NjM2NTY4MDAsInNpZCI6IjkiLCJuaWNrbmFtZSI6InBhbGUiLCJlbWFpbCI6ImVAZ21haWwuY29tIiwiaHR0cDovL3NjaGVtYXMubWljcm9zb2Z0LmNvbS93cy8yMDA4LzA2L2lkZW50aXR5L2NsYWltcy9yb2xlIjoiTWVtYmVyIiwiaWF0IjoxNzYzNjU2ODAwLCJuYmYiOjE3NjM2NTY4MDB9.fFGqhdzM5WjjBPUkV1xueNywksDjV3JPEGa-BCjSvTg
+
+###
+
+GET http://localhost:5043/draweb-api/users/drawings/9
+Content-Type: application/json
+Authorization: Bearer eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJhdWQiOiJodHRwOi8vbG9jYWxob3N0OjUwNDMiLCJpc3MiOiJodHRwOi8vbG9jYWxob3N0OjUwNDMiLCJleHAiOjE3NjM1OTk5NzksInNpZCI6IjkiLCJuaWNrbmFtZSI6InBhbGUiLCJlbWFpbCI6ImVAZ21haWwuY29tIiwiaHR0cDovL3NjaGVtYXMubWljcm9zb2Z0LmNvbS93cy8yMDA4LzA2L2lkZW50aXR5L2NsYWltcy9yb2xlIjoiTWVtYmVyIiwiaWF0IjoxNzYzNTk5OTc5LCJuYmYiOjE3NjM1OTk5Nzl9.PyOe5hmnzMVtqKM_hNt8pM0ob-puJV2zsqBRq12nHS8
+
+###
+
+DELETE http://localhost:5043/draweb-api/users/drawings/11
+Authorization: Bearer eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJhdWQiOiJodHRwOi8vbG9jYWxob3N0OjUwNDMiLCJpc3MiOiJodHRwOi8vbG9jYWxob3N0OjUwNDMiLCJleHAiOjE3NjM2NTcyMjQsInNpZCI6IjkiLCJuaWNrbmFtZSI6InBhbGUiLCJlbWFpbCI6ImVAZ21haWwuY29tIiwiaHR0cDovL3NjaGVtYXMubWljcm9zb2Z0LmNvbS93cy8yMDA4LzA2L2lkZW50aXR5L2NsYWltcy9yb2xlIjoiTWVtYmVyIiwiaWF0IjoxNzYzNjU3MjI0LCJuYmYiOjE3NjM2NTcyMjR9.NSM7Yj6ihBz0msDAqB4eqah4PWZs9M1HGY3cf-WB3S0

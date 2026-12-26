@@ -104,3 +104,18 @@ The following security practices were implemented:
 In the [Test Project](/service/DrawebTest/) you can find the tests of the Data Layer. 
 
 ## Improvements for future versions
+- [ ] Implement Undo and Redo functionality
+- [ ] Implement Tests for service layer
+- [ ] Hash passwords before storing them in the database
+- [ ] Secure JWT storage
+- [ ] Implement refresh tokens for JWT
+- [ ] Implement error handling middleware in the backend
+- [ ] Script for deployment
+- [ ] Modularize CSS and JavaScript client files powered by a static analyzer
+- [ ] Improve performance for the first drawing of a shape
+- [ ] Implement shapes resizing feature
+- [ ] Implement a feature for updating shape properties after being drawn.
+- [ ] Use classes and modules in CSS files.
+
+## License
+This project is licensed under the [MIT License](LICENSE).
