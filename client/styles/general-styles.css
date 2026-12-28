@@ -78,6 +78,7 @@ button.secondary-button:hover {
 button.error-button {
   background-color: #fb8500;
 }
+button.error-button svg,
 button.error-button img {
   width: 20px;
   height: 20px;
@@ -91,6 +92,7 @@ button.icon-button {
   justify-content: center;
   background-color: #ffb703;
 }
+button.icon-button svg,
 button.icon-button img {
   width: 20px;
   height: 20px;
@@ -110,6 +112,7 @@ button.upload-button {
 button.upload-button:hover {
   filter: brightness(80%);
 }
+button svg,
 button img {
   width: 20pt;
   height: 20pt;

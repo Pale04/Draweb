@@ -89,6 +89,7 @@ form button {
   justify-content: center;
   align-items: center;
 }
+.canvas-toolbar-extra .layer-button svg,
 .canvas-toolbar-extra .layer-button img {
   width: 40px;
   height: 40px;

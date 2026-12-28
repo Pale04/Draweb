@@ -91,7 +91,7 @@ form {
         padding: 0;
         @include flex-center;
 
-        img {
+        svg, img {
             width: 40px;
             height: 40px;
             padding: 5px 5px;

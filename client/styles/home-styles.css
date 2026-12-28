@@ -78,6 +78,7 @@ h1 {
   height: 70pt;
   width: 70pt;
 }
+.new-draw-button > svg,
 .new-draw-button > img {
   width: 50pt;
   height: 50pt;
